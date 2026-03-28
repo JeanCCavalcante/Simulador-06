@@ -1,0 +1,1 @@
+print ("Simulador 06")
